@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description" content="A premium personal portfolio showcasing my projects and skills.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    
+    <header class="glass-nav">
+        <nav>
+            <div class="logo">PortFolio.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch-text" data-text="Creative Developer.">Creative Developer.</h1>
+                <p class="subtitle">Building digital experiences with modern web technologies and a focus on beautiful, functional design.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container glass-panel">
+                <div class="about-text">
+                    <p>I am a passionate software developer specializing in creating stunning, user-centric web applications. With a strong foundation in modern web technologies, I strive to build scalable and maintainable solutions that solve real-world problems.</p>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">UI/UX</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card glass-panel">
+                    <div class="project-info">
+                        <h3>Project Alpha</h3>
+                        <p>A comprehensive web platform for data visualization and real-time analytics.</p>
+                        <a href="#" class="project-link">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card glass-panel">
+                    <div class="project-info">
+                        <h3>Project Beta</h3>
+                        <p>An innovative e-commerce solution with advanced search and filtering capabilities.</p>
+                        <a href="#" class="project-link">Learn More &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card glass-panel">
+                    <div class="project-info">
+                        <h3>Project Gamma</h3>
+                        <p>A beautifully designed mobile-first application for task management.</p>
+                        <a href="#" class="project-link">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-container glass-panel">
+                <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+                <a href="mailto:hello@example.com" class="btn primary">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> My Portfolio. Built with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
